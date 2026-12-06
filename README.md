@@ -1,7 +1,6 @@
 # Fluidez Text
-Is developed from Google Sans Text ([here](https://fonts.google.com/specimen/Google+Sans))
+Is developed from Google Sans Flex ([here](https://github.com/googlefonts/googlesans)) and
+Google Sans Flex ([here](https://github.com/googlefonts/googlesans-flex))
 Main changes:
-- Weights taken from Google Sans Text Light GRAD -50 and Bold GRAD 200
-- Reinstated old vertical metrics
-- Multiplexed design
-- And others.
+- Latin glyphs from Google Sans Flex (instanced from opsz=10, wdth=90 and wght=300:400:800)
+- Greek/Cyrillic glyphs from Google Sans
